@@ -52,12 +52,6 @@ cd client
 npm install
 ```
 
-Create a `.env` file in `client` using `.env.example`:
-
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
 Start the frontend:
 
 ```bash
@@ -75,3 +69,4 @@ npm run dev
 
 - Replace `your_mongodb_atlas_uri` with your MongoDB Atlas connection string.
 - Start the server before using the frontend.
+- The frontend now uses `/api` and Vite proxies requests to `http://localhost:5000` in development, so no client `.env` file is needed.
